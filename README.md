@@ -61,3 +61,17 @@ pip install -r requirements.txt
 ## 8. Application Preview
 
 Screenshots of the movie recommendation application will be added here.
+
+## Dataset Attribution and License
+
+This project uses the [MovieLens ml-latest-small dataset](https://grouplens.org/datasets/movielens/), provided by GroupLens Research at the University of Minnesota.
+
+The dataset is redistributed under the original MovieLens usage license. Please refer to the original license for its terms and conditions.
+
+**Citation:**
+
+Harper, F. M., & Konstan, J. A. (2015). The MovieLens Datasets: History and Context. *ACM Transactions on Interactive Intelligent Systems*, 5(4), 19:1–19:19.
+
+https://doi.org/10.1145/2827872
+
+This project is not affiliated with or endorsed by the University of Minnesota or GroupLens Research.
