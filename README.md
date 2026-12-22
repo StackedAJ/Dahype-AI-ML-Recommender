@@ -1,49 +1,63 @@
-# Movie Recommendation System
+# Movie Recommendation System (MovieLens `ml-latest-small`)
 
-## Project Overview
+## 1. Project Overview
+An end-to-end Movie Recommendation System built in Python using **Item-Based Collaborative Filtering** with a **Genre-Based Cosine Similarity** fallback. The project separates exploratory data analysis, preprocessing, model evaluation, core recommendation logic, and an interactive Streamlit web interface.
 
-This project aims to build a movie recommendation system using the MovieLens dataset. The goal is to analyse user ratings and movie information to understand user preferences and eventually recommend movies.
+## 2. Problem Statement
+Streaming and content platforms host thousands of movies, making manual discovery difficult for users. We need an automated system that analyzes historical user rating patterns—and falls back to movie genre attributes when rating data is sparse—to surface relevant movie recommendations.
 
-## Dataset Information
+## 3. Project Objectives
+- Explore and clean the MovieLens `ml-latest-small` dataset.
+- Construct a user-item rating matrix while properly distinguishing unrated (`NaN`) entries from low ratings.
+- Implement Item-Based Collaborative Filtering using cosine similarity.
+- Handle cold-start/sparse movies with a multi-hot genre similarity fallback.
+- Evaluate rating prediction accuracy without data leakage using RMSE.
+- Deliver a clean, beginner-friendly Streamlit web application.
 
-- **Dataset:** MovieLens Latest Small
-- **Source:** [GroupLens MovieLens](https://grouplens.org/datasets/movielens/latest/)
-- **Number of ratings:** 100,836
-- **Number of movies:** 9,742
-- **Number of users:** 610
-- **Number of tag applications:** 3,683
+## 4. Dataset Description
+Uses the **MovieLens `ml-latest-small`** dataset:
+- `movies.csv`: ~9,742 movies (`movieId`, `title`, `genres`).
+- `ratings.csv`: ~100,836 ratings (`userId`, `movieId`, `rating`, `timestamp`) from ~610 users on a `0.5`–`5.0` star scale.
 
-## Dataset Structure
+## 5. Technologies Used
+- **Python** — Core programming language
+- **NumPy** — Numerical array operations and RMSE calculation
+- **Pandas** — Data loading, cleaning, merging, and pivoting
+- **Scikit-learn** — `cosine_similarity`, `train_test_split`, `mean_squared_error`
+- **Streamlit** — Interactive web application
+- **Google Colab** — Notebook experimentation
 
-The dataset contains the following CSV files:
+## 6. Project Folder Structure
+```text
+movie-recommender/
+│
+├── data/
+│   ├── movies.csv
+│   └── ratings.csv
+│
+├── notebooks/
+│   ├── 01_data_exploration.ipynb
+│   ├── 02_data_preprocessing.ipynb
+│   └── 03_model_development.ipynb
+│
+├── src/
+│   ├── data_processing.py
+│   └── recommender.py
+│
+├── app.py
+├── requirements.txt
+└── README.md
+```
+## 7. Installation and Setup
 
-| File | Description |
-|---|---|
-| `ratings.csv` | User ratings for movies |
-| `movies.csv` | Movie IDs, titles and genres |
-| `tags.csv` | Tags applied to movies by users |
-| `links.csv` | Links to external movie databases |
+1. Clone the repository.
+2. Navigate to the project folder.
+3. Install the required libraries:
 
-## Initial Observations
+```bash
+pip install -r requirements.txt
+```
 
-1. The ratings dataset contains user IDs, movie IDs, ratings and timestamps.
-2. Users provide ratings on a 0.5 to 5.0 scale.
-3. Each movie is identified by a unique movie ID.
-4. Movies can belong to multiple genres.
-5. The ratings dataset can be used to analyse user preferences and movie popularity.
-6. User ratings can help identify similarities between users and movies.
+## 8. Application Preview
 
-## Technologies Used
-
-- Python
-- NumPy
-- Pandas
-- Jupyter Notebook
-- Git and GitHub
-
-## Progress
-- [x] Project setup
-- [x] Dataset exploration
-- [ ] Baseline recommender
-- [ ] Collaborative filtering
-- [ ] Model evaluation
+Screenshots of the movie recommendation application will be added here.
