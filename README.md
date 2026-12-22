@@ -25,7 +25,6 @@ Uses the **MovieLens `ml-latest-small`** dataset:
 - **Pandas** — Data loading, cleaning, merging, and pivoting
 - **Scikit-learn** — `cosine_similarity`, `train_test_split`, `mean_squared_error`
 - **Streamlit** — Interactive web application
-- **Google Colab** — Notebook experimentation
 
 ## 6. Project Folder Structure
 ```text
